@@ -1,0 +1,80 @@
+<html>
+<head>
+    <title>
+        Latihan Event Javascript
+    </title>
+
+</head>
+
+<body>
+
+    <h1>Belajar Event Javascript</h1>
+    <script src="main.js"></script>
+    
+    <!--Ini event onclick-->
+    <form>
+        <input type="button" name="test" value="Click me" onclick="inform()">
+    </form>
+
+
+    <!--Ini event onclick-->
+
+    <form name="go">
+        <input type="radio" name="C1" onclick="document.bgColor='lightblue'">
+        <input type="radio" name="C1" onclick="document.bgColor='lightyellow'">
+        <input type="radio" name="C1" onclick="document.bgColor='lightgreen'">
+    </form><br>
+    <button onclick="this.innerHTML=Date()">The time is?</button><br><br>
+
+    
+    <!--Ini event onmouse-->
+
+    <table>
+        <tr onmouseover="this.bgColor='lightblue'"
+        onmouseout="this.bgColor='blue'">
+        <td>Baris pertama</td>
+        </tr>
+    </table><br>
+
+    <!--Penanganan Object String untuk memeriksa password 
+    Catatan: hapus komentar pada main.js di penanganan string validasi email
+    -->
+
+    <form name="test" onSubmit="checkemail(this.test2.value);return false">
+        <input type="text" size=20 name="test2"> <input type="submit" value="Submit">
+    </form><br>
+
+
+    <!--Manipulasi Inner HTML
+    Catatan: hapus komentar di main.js pada manipulasi Inner HTML
+    -->
+
+    <h1 id="kepala">Selamat Datang user!!</h1>
+    <input type="button" onclick="lihatisi()" value="Lihat isi H1">
+    <input type="button" onclick="tukarisi()" value="Tukar isi H1"><br>
+
+    Ketik tulisan di form di bawah:<br>
+    <input type=text name="teks" id="teks">
+    <input type="button" onclick="rubahnilai()" value="Lihat">
+    <input type="button" onclick="tukarisinilai()" value="Tukar"><br><br>
+    
+
+    <!--Penanganan Form Checkbox
+    Catatan: hapus komentar di main.js pada penanganan form
+    -->
+    <form>
+        <input type="checkbox" id="myCheck" />
+        <input type="button" onclick="check()"
+        value="Check Checkbox" />
+        <input type="button" onclick="uncheck()"
+        value="Uncheck Checkbox" /><br>
+    </form>
+        
+    <h3>Jenis Kelamin:</h3>
+        <input type=radio value="Laki-laki" name="kelamin"
+            onclick="setkelamin(this.value)">Laki-laki<br>
+        <input type=radio value="Perempuan" name="kelamin"
+            onclick="setkelamin(this.value)">Perempuan<br>
+        <input type=text id="kelaminmu">
+</body>
+</html>
